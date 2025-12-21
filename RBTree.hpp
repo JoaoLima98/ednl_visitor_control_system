@@ -4,28 +4,25 @@
 #include "RBNode.hpp"
 #include <iostream>
 #include <string>
+#include <queue> // Permitido pelo PDF para "auxiliar operações"
 
 using namespace std;
 
 class RBTree {
 private:
     RBNode* root;
-
-    // Funções auxiliares de rotação
+    RBNode* nil; 
+    
     void leftRotate(RBNode* x);
     void rightRotate(RBNode* x);
-
-    // Funções auxiliares de balanceamento
     void fixInsert(RBNode* k);
 
     // Auxiliares recursivos
     void printInOrderHelper(RBNode* node);
+    void countDateHelper(RBNode* node, string date, int& count);
     void clearHelper(RBNode* node);
 
-    // Auxiliar de busca interna
     RBNode* searchNode(string cpf);
-
-    // Auxiliares de remoção (Simplificado para BST, pois RBT Delete é muito extenso)
     RBNode* minValueNode(RBNode* node);
     RBNode* deleteNodeHelper(RBNode* root, string cpf);
 
@@ -35,9 +32,12 @@ public:
 
     void insert(Visitor* visitor);
     Visitor* search(string cpf);
-    bool remove(string cpf); // Retorna true se removeu
+    bool remove(string cpf);
     
-    void printReport(); // Relatório em ordem alfabética/CPF
+    
+    void printReportByCPF();        
+    void breadthFirstPrint();       
+    int countVisitorsOnDate(string date); 
 };
 
 #endif

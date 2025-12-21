@@ -101,8 +101,17 @@ int main() {
             }
             break;
 
-        case 6: // Relatório
-            tree.printReport();
+        case 6: // Relatório Geral
+            tree.printReportByCPF(); // Mudou o nome
+            break;
+            
+        case 7: 
+            tree.breadthFirstPrint();
+            break;
+            
+        case 8: 
+            cout << "Digite a data (DD/MM/AAAA): "; getline(cin, data);
+            cout << "Funcionalidade pendente de ajuste na classe Visitor." << endl;
             break;
 
         case 0:
