@@ -1,0 +1,86 @@
+CPF;NOME;ORIGEM
+58293017465;Thiago Ribeiro;Visitante Externo
+73928410567;Marcos Antonio de Araujo;IFRN
+20594817362;Larissa Bezerra dos Santos;Empresa Terceirizada
+91827364051;Rafael Henrique da Silva Santos;Visitante Externo
+46290517384;Juliana Freitas Costa;UFRN
+57103849261;Pedro Henrique Nunes da Rocha;IFRN
+84017362958;Natalia Soares Pacheco Lima;UERN
+36271849560;Carlos Eduardo Lima Nogueira;Visitante Externo
+90518374628;Vanessa Almeida Lobo Ferreira;Empresa Terceirizada
+17492836051;Igor Martins Silva;IFRN
+68320591746;Helena Cristina Pereira dos Dantas;Empresa Parceira
+59028471639;Thiago Farias Cunha;Visitante Externo
+28174639504;Gabriela Torres Medeiros;Empresa Terceirizada
+71039528461;Eduardo Nunes Barreto;IFRN
+49281736054;Sara Beatriz Cunha Oliveira;UFRN
+18740629375;Daniela Rocha Albuquerque;Empresa Terceirizada
+97261038459;Lucas Vinicius Matos Azevedo;IFRN
+24860197354;Ana Paula Silva Monteiro;IFRN
+69017384521;Otavio Ribeiro Barros Neto;Visitante Externo
+83519274608;Marina Peixoto Costa Lima;UFRN
+41297386051;William Guedes Filho;IFRN
+56091837462;Henrique Azevedo Morais;IFRN
+19736502841;Bruno Costa Fernandes;UFRN
+82649103758;Camila Rangel Soares;Empresa Parceira
+34861092754;Felipe Moura Andrade Silva;Visitante Externo
+71038496251;Isabela Cavalcante Rocha;UERN
+96285103746;Paula Teixeira Almeida Santos;Empresa Parceira
+15482963078;Gabriel Santos Oliveira Lima;Visitante Externo
+80521794638;Elaine Soares Batista Nunes;UFRN
+23984017596;Kaio Ribeiro Costa;Visitante Externo
+67190328456;Aline Batista Souza Lima;UERN
+49502718364;Breno Macedo Oliveira Santos;Visitante Externo
+83017496258;Karen Medeiros Silva Rocha;Empresa Parceira
+26194038517;Diego Monteiro Nunes;IFRN
+94720518364;Fernanda Alves Morais;UERN
+18463097528;Joao Victor Costa;Visitante Externo
+57283019465;Olivia Lima Rocha;Empresa Terceirizada
+80317462591;Rafael Costa Guimaraes Silva;IFRN
+46928103754;Nicolas Almeida Santos;Visitante Externo
+59018374625;Camila Torres Batista;Empresa Parceira
+17493058261;Thiago Alves Freitas Costa;Visitante Externo
+62850193746;Marcos Silva Andrade Neto;IFRN
+93501728460;Sara Nunes Pacheco Ribeiro;UFRN
+28196403758;Igor Teixeira Cavalcante Lima;IFRN
+40718529634;Vanessa Rocha Monteiro Alves;Empresa Terceirizada
+65019374285;Eduarda Pinho Souza Mendes;UERN
+17285039461;Pedro Azevedo Ribeiro Costa;IFRN
+90374618520;Juliana Barros Silva Lima;UFRN
+28471903658;Felipe Cunha Monteiro Rocha;Visitante Externo
+59103746285;Larissa Farias Andrade Nunes;Empresa Terceirizada
+73840915267;Henrique Lobo Morais Silva;IFRN
+16482039571;Natalia Mendes Cavalcante Rocha;UERN
+92837465018;Lucas Pereira Souza Lima;IFRN
+37501628495;Marina Costa Guedes Araujo;UFRN
+50918273645;Carlos Nogueira Lima Silva;Visitante Externo
+18475029361;Ana Paula Monteiro Fernandes;IFRN
+69283017546;Otavio Lima Araujo Costa;Visitante Externo
+41752986034;William Rocha Souza Guedes;IFRN
+85017429635;Bruno Farias Monteiro Silva;UFRN
+29360817495;Aline Soares Ribeiro;UERN
+57184290364;Rafael Pacheco Morais Lima;IFRN
+83017549268;Gabriela Matos Almeida Rocha;Empresa Terceirizada
+16492038571;Igor Cunha Fernandes Silva;IFRN
+90735412860;Vanessa Teixeira Andrade Costa;Empresa Parceira
+28509374651;Diego Barros Lima Azevedo;IFRN
+64190283754;Eduardo Lima Souza Nogueira;IFRN
+39501827462;Sara Guedes Monteiro Rocha;UFRN
+72039845167;Pedro Nunes Cavalcante Silva;IFRN
+41860293574;Camila Araujo Andrade Lima;Empresa Parceira
+95371028469;Thiago Rocha Guimaraes Santos;Visitante Externo
+27469018352;Larissa Batista Monteiro Nunes;Empresa Terceirizada
+50817429365;Lucas Dantas Morais Silva;IFRN
+16283950741;Marcos Cunha Ribeiro Azevedo;IFRN
+83059127468;Juliana Pinho Monteiro Costa;UFRN
+49570218364;Rafael Matos Guedes Fernandes;IFRN
+17492836051;Natalia Freitas Andrade Rocha;UERN
+68203519478;Felipe Guedes Ribeiro Monteiro;Visitante Externo
+30918475266;Ana Costa Souza Lima;IFRN
+92761038452;Bruno Lima Morais Rocha;UFRN
+48175029364;Helena Rocha Cavalcante Nunes;Empresa Parceira
+65029183745;Igor Barros Fernandes Silva;IFRN
+17394582061;Vanessa Cunha Monteiro Azevedo;Empresa Terceirizada
+90817452639;Pedro Martins Lima Rocha;IFRN
+26409518374;Marina Lobo Andrade Guedes;UFRN
+53182740695;Carlos Teixeira Morais Santos;Visitante Externo
