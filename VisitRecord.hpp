@@ -14,18 +14,13 @@ private:
     string reason;
 
 public:
-    
     VisitRecord(string date, string entryTime, string reason);
-
     
     void setExitTime(string exitTime);
     string getExitTime();
     string getDate();
     
-    
     bool isOpen();
-
-    
     void printRecord();
 };
 

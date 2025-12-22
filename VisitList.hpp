@@ -3,7 +3,6 @@
 
 #include "VisitRecord.hpp"
 
-
 struct ListNode {
     VisitRecord* visit;
     ListNode* next;
@@ -11,20 +10,22 @@ struct ListNode {
 
 class VisitList {
 private:
-    ListNode* head; // cabeca
-    ListNode* tail; // cauda
+    ListNode* head; 
+    ListNode* tail; 
 
 public:
     VisitList();
-    ~VisitList(); // destrutor (professor leandro ensinou na aula)
+    ~VisitList();
+
+    void addVisit(VisitRecord* newVisit);
+    VisitRecord* findOpenVisit();
+    
+    bool hasVisitOnDate(string date);
 
     
-    void addVisit(VisitRecord* newVisit);
+    int count(); 
+    
 
-   // Busca a última visita que não tem horário de saída (para registrar saída)
-    VisitRecord* findOpenVisit();
-
-   
     void printHistory();
 };
 

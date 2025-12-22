@@ -4,7 +4,7 @@ VisitRecord::VisitRecord(string date, string entryTime, string reason) {
     this->date = date;
     this->entryTime = entryTime;
     this->reason = reason;
-    this->exitTime = ""; // Começa vazio, indicando visita acaba de iniciar
+    this->exitTime = ""; 
 }
 
 void VisitRecord::setExitTime(string exitTime) {
@@ -20,12 +20,12 @@ string VisitRecord::getDate() {
 }
 
 bool VisitRecord::isOpen() {
-    return this->exitTime == ""; // Se vazio, a visita está em andamento
+    return this->exitTime == ""; 
 }
 
 void VisitRecord::printRecord() {
     cout << "Data: " << date 
          << " | Entrada: " << entryTime 
-         << " | Saída: " << (exitTime.empty() ? "Em Andamento" : exitTime) 
+         << " | Saida: " << (exitTime.empty() ? "Em Andamento" : exitTime) 
          << " | Motivo: " << reason << endl;
 }

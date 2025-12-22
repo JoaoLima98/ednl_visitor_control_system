@@ -10,8 +10,8 @@ VisitList::~VisitList() {
     while (current != nullptr) {
         ListNode* temp = current;
         current = current->next;
-        delete temp->visit; // Limpa objeto Visita
-        delete temp;        // lompa nó da lista
+        delete temp->visit; 
+        delete temp;        
     }
 }
 
@@ -30,7 +30,6 @@ void VisitList::addVisit(VisitRecord* newVisit) {
 }
 
 VisitRecord* VisitList::findOpenVisit() {
-    // localizar o último registro sem saída
     ListNode* current = head;
     VisitRecord* openVisit = nullptr;
 
@@ -43,10 +42,22 @@ VisitRecord* VisitList::findOpenVisit() {
     return openVisit;
 }
 
+// Implementacao da busca por data
+bool VisitList::hasVisitOnDate(string date) {
+    ListNode* current = head;
+    while (current != nullptr) {
+        if (current->visit->getDate() == date) {
+            return true;
+        }
+        current = current->next;
+    }
+    return false;
+}
+
 void VisitList::printHistory() {
     ListNode* current = head;
     if (current == nullptr) {
-        cout << "Nenhum histórico encontrado." << endl;
+        cout << "Nenhum historico encontrado." << endl;
         return;
     }
 
@@ -54,4 +65,14 @@ void VisitList::printHistory() {
         current->visit->printRecord();
         current = current->next;
     }   
+}
+
+int VisitList::count() {
+    int c = 0;
+    ListNode* current = head;
+    while (current != nullptr) {
+        c++;
+        current = current->next;
+    }
+    return c;
 }

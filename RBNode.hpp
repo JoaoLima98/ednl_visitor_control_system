@@ -3,12 +3,12 @@
 
 #include "Visitor.hpp"
 
-// Enumeration foi recomendado pelo professor Leandro na última apresentação
+// Enumeração para cor
 enum Color { RED, BLACK };
 
 class RBNode {
 private:
-    Visitor* visitor;  // Os dados (a chave está dentro de visitor->getCpf())
+    Visitor* visitor; 
     
     RBNode* parent;
     RBNode* left;
@@ -17,9 +17,7 @@ private:
     Color color;
 
 public:
- 
     RBNode(Visitor* visitor);
-
 
     void setVisitor(Visitor* v);
     Visitor* getVisitor();

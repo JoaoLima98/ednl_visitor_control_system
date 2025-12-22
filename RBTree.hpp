@@ -4,20 +4,19 @@
 #include "RBNode.hpp"
 #include <iostream>
 #include <string>
-#include <queue> // Permitido pelo PDF para "auxiliar operações"
+#include <queue> // Necessario para o BFS
 
 using namespace std;
 
 class RBTree {
 private:
     RBNode* root;
-    RBNode* nil; 
-    
+    RBNode* nil; // O Sentinela T.NIL
+
     void leftRotate(RBNode* x);
     void rightRotate(RBNode* x);
     void fixInsert(RBNode* k);
 
-    // Auxiliares recursivos
     void printInOrderHelper(RBNode* node);
     void countDateHelper(RBNode* node, string date, int& count);
     void clearHelper(RBNode* node);
@@ -34,7 +33,7 @@ public:
     Visitor* search(string cpf);
     bool remove(string cpf);
     
-    
+    // Funcoes exigidas:
     void printReportByCPF();        
     void breadthFirstPrint();       
     int countVisitorsOnDate(string date); 

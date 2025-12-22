@@ -15,7 +15,6 @@ private:
     VisitList history;
 
 public:
-    
     Visitor(string cpf, string name, string origin);
 
     string getCpf();
@@ -23,10 +22,15 @@ public:
     string getOrigin();
 
     void registerEntry(string date, string time, string reason);
-    bool registerExit(string exitTime); // Retorna falso se não encontrar visita
+    bool registerExit(string exitTime); 
     
-    // Validação para remoção
     bool hasOpenVisit();
+    
+    bool visitedOnDate(string date);
+
+    // --- O QUE FALTOU: ---
+    int getVisitCount();
+    // ---------------------
 
     void printVisitorInfo();
     void printFullHistory();

@@ -20,27 +20,29 @@ string Visitor::getOrigin() {
 
 void Visitor::registerEntry(string date, string time, string reason) {
     VisitRecord* newVisit = new VisitRecord(date, time, reason);
-    // adiaciona na lista interna
     history.addVisit(newVisit);
 }
 
 bool Visitor::registerExit(string exitTime) {
-    // encontra a visita que está atualmente aberta (sem horário de saída)
     VisitRecord* openVisit = history.findOpenVisit();
 
     if (openVisit != nullptr) {
         openVisit->setExitTime(exitTime);
         return true;
     }
-    
     return false; 
 }
 
 bool Visitor::hasOpenVisit() {
-    // Se findOpenVisit retornar um ponteiro, significa que há uma visita ativa
     return (history.findOpenVisit() != nullptr);
 }
 
+bool Visitor::visitedOnDate(string date) {
+    return history.hasVisitOnDate(date);
+}
+int Visitor::getVisitCount() {
+    return history.count();
+}
 void Visitor::printVisitorInfo() {
     cout << "Visitor: " << name << " (CPF: " << cpf << ")" << endl;
     cout << "Origin: " << origin << endl;
@@ -48,7 +50,7 @@ void Visitor::printVisitorInfo() {
 
 void Visitor::printFullHistory() {
     printVisitorInfo();
-    cout << "--- Visit History ---" << endl;
+    cout << "--- Historico de Visitas ---" << endl;
     history.printHistory();
-    cout << "---------------------" << endl;
+    cout << "----------------------------" << endl;
 }
