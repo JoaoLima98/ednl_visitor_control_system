@@ -168,15 +168,6 @@ Visitor* RBTree::search(string cpf) {
 
 // --- Relatorios ---
 
-void RBTree::printInOrderHelper(RBNode* node) {
-    if (node != nil) {
-        printInOrderHelper(node->getLeft());
-        Visitor* v = node->getVisitor();
-        cout << "CPF: " << v->getCpf() << " | Nome: " << v->getName() << endl;
-        printInOrderHelper(node->getRight());
-    }
-}
-
 void RBTree::printReportByCPF() {
     if (root == nil) {
         cout << "Nenhum visitante cadastrado." << endl;
