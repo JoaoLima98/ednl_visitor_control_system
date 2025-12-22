@@ -20,6 +20,7 @@ void showMenu() {
 
 int main() {
     RBTree tree;
+    FileLoader::loadVisitors("visitantes.txt", tree);
     int option;
     string cpf, nome, origem, data, hora, motivo;
 
